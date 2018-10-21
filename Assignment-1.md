@@ -9,7 +9,7 @@ Output in Excel
 
 Class Diagram
 
-![](https://github.com/yyinggg/244894-STIW3054-A181-A1/blob/master/output%20in%20excel.PNG)
+![](https://github.com/yyinggg/244894-STIW3054-A181-A1/blob/master/uml.PNG)
 
 JAR file 
 * [Apache POI](https://poi.apache.org/download.html)
